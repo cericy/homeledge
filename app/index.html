@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger is a household budget site that runs entirely offline: monthly overview, transactions, budgets, savings goals and reports.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a href="#/" class="brand-name"><span class="brand-mark" aria-hidden="true"></span>HomeLedger</a>
+    <span class="tagline">Household budget, kept simple</span>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <label class="month-picker">Month
+    <select id="monthSelect" aria-label="Choose a month"></select>
+  </label>
+</header>
+<main id="app"></main>
+<footer class="site-footer">
+  <p>HomeLedger — your money stays on your device. All data is stored locally in your browser; nothing is sent anywhere.</p>
+</footer>
+</body>
+</html>
